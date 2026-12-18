@@ -1,7 +1,7 @@
 # Prestamos-De-Biblioteca Elvisjosue Lee Ponce Aias (2026-0367).
 Aplicación en C# Windows Forms (frmPrestamos) para registrar préstamos de libros, calcular fecha límite y controlar devoluciones con mora de RD$25 por día de retraso usando DateTimePicker, ErrorProvider y MessageBox.
 
-# Caso 3 – Préstamos de Biblioteca (`frmPrestamos`)
+# Préstamos de Biblioteca (`frmPrestamos`)
 
 Nombre: Tu nombre completo
 Matrícula: Tu matrícula
