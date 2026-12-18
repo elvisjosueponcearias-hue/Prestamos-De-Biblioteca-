@@ -3,9 +3,6 @@ Aplicación en C# Windows Forms (frmPrestamos) para registrar préstamos de libr
 
 # Préstamos de Biblioteca (`frmPrestamos`)
 
-Nombre: Tu nombre completo
-Matrícula: Tu matrícula
-
 Descripción:
 
 Aplicación de escritorio en C# Windows Forms (`frmPrestamos`) para registrar préstamos de libros, calcular la fecha límite, controlar devoluciones, aplicar mora de RD$25.00 por día de retraso y acumular el total de mora cobrada mediante `DateTimePicker`, `ErrorProvider` y `MessageBox`.
